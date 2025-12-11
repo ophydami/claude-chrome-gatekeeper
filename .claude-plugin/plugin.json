@@ -1,0 +1,10 @@
+{
+  "name": "chrome-gatekeeper",
+  "version": "1.0.0",
+  "description": "Scan Chrome extensions for Chrome Web Store rejection risks and fix compliance issues. Supports vanilla JS/TS, Plasmo, WXT, and framework-based extensions.",
+  "author": {
+    "name": "Gboyega Ofi",
+    "email": "gboyega.ofi@gmail.com"
+  },
+  "keywords": ["chrome", "extension", "web-store", "compliance", "review", "rejection", "plasmo", "wxt", "manifest-v3"]
+}
